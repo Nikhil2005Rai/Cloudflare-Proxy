@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cf-glm-relay
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
